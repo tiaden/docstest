@@ -1,0 +1,28 @@
+site_name: My Docs Project
+site_description: Example documentation website deployed from Markdown to GitHub Pages
+site_url: https://tiaden.github.io/docstest/
+repo_url: https://github.com/tiaden/docstest
+repo_name: tiaden/docstest
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Guide:
+      - Writing Docs: guide/writing-docs.md
+      - Deployment: guide/deployment.md
